@@ -87,10 +87,10 @@
       if (it.seccion && it.seccion !== ultimaSeccion) { filas += `<div class="seccion">${esc(it.seccion)}</div>`; ultimaSeccion = it.seccion; }
       filas += `<div class="fila"><div>${esc(it.nombre)}<div class="cant">${esc(it.cantidad)}</div></div><b>${money(it.importe)}</b></div>`;
     });
-    const pdf = s.pdf ? `<a class="btn btn-g pdf" href="${SUPABASE_URL}/storage/v1/object/public/cotizaciones-pdf/${token}.pdf" target="_blank" rel="noopener">📄 Descargar el PDF</a>` : '';
+    const pdf = s.pdf ? `<a class="btn btn-g pdf" href="${SUPABASE_URL}/storage/v1/object/public/cotizaciones-pdf/${token}.pdf" target="_blank" rel="noopener">Descargar el PDF</a>` : '';
     const cond = (s.condiciones || []).length ? `<div class="cond"><h2>Condiciones</h2><ol>${s.condiciones.map(c => `<li>${esc(c)}</li>`).join('')}</ol></div>` : '';
     const accion = d.aceptada
-      ? `<div class="accion"><div class="ok">✅ <b>Esta cotización ya fue aceptada</b>${d.aceptada_nombre ? ' por ' + esc(d.aceptada_nombre) : ''} el ${fecha(d.aceptada_at)}. Nos pondremos en contacto contigo para el anticipo y la fecha de inicio.</div></div>`
+      ? `<div class="accion"><div class="ok"><b>Esta cotización ya fue aceptada</b>${d.aceptada_nombre ? ' por ' + esc(d.aceptada_nombre) : ''} el ${fecha(d.aceptada_at)}. Nos pondremos en contacto contigo para el anticipo y la fecha de inicio.</div></div>`
       : `<div class="accion" id="accion"><h2>¿Todo en orden?</h2>
           <p>Al aceptar confirmas que estás de acuerdo con esta cotización y sus condiciones. Te contactaremos para el anticipo y la fecha de inicio.</p>
           <input id="nombre" autocomplete="name" placeholder="Escribe tu nombre completo" maxlength="120">
@@ -113,7 +113,7 @@
       try {
         const r = await rpc('propuesta_aceptar', { p_token: token, p_nombre: nombre });
         if (!r || !r.ok) throw new Error(r && r.error);
-        document.getElementById('accion').innerHTML = `<div class="ok">🎉 <b>¡Gracias, ${esc(nombre)}!</b><br>Recibimos tu aceptación de la cotización ${esc(s.folio)}. Nos pondremos en contacto contigo muy pronto para el anticipo y la fecha de inicio.</div>
+        document.getElementById('accion').innerHTML = `<div class="ok"><b>¡Gracias, ${esc(nombre)}!</b><br>Recibimos tu aceptación de la cotización ${esc(s.folio)}. Nos pondremos en contacto contigo muy pronto para el anticipo y la fecha de inicio.</div>
           <a class="btn btn-g" href="https://wa.me/${WA}?text=${encodeURIComponent('Hola, acepté la cotización ' + s.folio)}">Escribirnos por WhatsApp</a>`;
       } catch (e) {
         btn.disabled = false; btn.textContent = 'Acepto esta cotización';

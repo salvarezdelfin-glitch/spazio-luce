@@ -15,14 +15,16 @@
 <meta property="og:title" content="Spazio Luce — Ingeniería, Diseño y Construcción de Espacios">
 <meta property="og:description" content="Ingeniería, interiorismo, obra e iluminación profesional. Tu espacio en las mejores manos.">
 <meta property="og:url" content="https://salvarezdelfin-glitch.github.io/spazio-luce/">
-<meta property="og:image" content="https://salvarezdelfin-glitch.github.io/spazio-luce/img/proyecto-1.jpg">
+<meta property="og:image" content="https://salvarezdelfin-glitch.github.io/spazio-luce/img/og-spazio-luce.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/proyecto-1.webp" type="image/webp" fetchpriority="high">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' fill='%23C9A227' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' fill='%23F7E21A' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
 
 <script type="application/ld+json">
 {
@@ -50,15 +52,15 @@
   [hidden]{display:none!important}
 
   :root{
-    --gold:#C9A227;
-    --gold-bright:#E4B84A;
+    --gold:#F7E21A;
+    --gold-bright:#FFEB4D;
     --bg:#0A0A0A;
     --bg-soft:#0F0F0E;
     --surface:#151513;
     --surface-2:#1C1C19;
     --text:#F4F0E6;
     --muted:#9A9280;
-    --line:rgba(201,162,39,0.18);
+    --line:rgba(247,226,26,0.18);
     --line-soft:rgba(244,240,230,0.08);
     --line-strong:rgba(244,240,230,0.22);
     --container:1240px;
@@ -160,6 +162,10 @@
   }
   .scrolled .header-inner{padding-block:15px}
 
+
+  /* Logo de la marca en SVG: sin fondo, se funde con la página */
+  .brand-logo{display:block;height:60px;width:auto;overflow:visible}
+  .footer-brand .brand-logo{height:84px;margin-bottom:6px}
   .brand{display:flex;flex-direction:column;line-height:1}
   .brand b{font-family:'Playfair Display',serif;font-size:20px;font-weight:800;letter-spacing:.18em}
   .brand span{font-size:8.5px;letter-spacing:.34em;color:var(--gold);margin-top:5px;font-weight:600}
@@ -298,7 +304,7 @@
 
   .scroll-cue{
     position:absolute;left:50%;bottom:26px;transform:translateX(-50%);
-    width:24px;height:38px;border:1.5px solid rgba(201,162,39,0.6);border-radius:12px;
+    width:24px;height:38px;border:1.5px solid rgba(247,226,26,0.6);border-radius:12px;
     display:flex;justify-content:center;padding-top:7px;
   }
   .scroll-cue::before{content:"";width:3px;height:8px;background:var(--gold);border-radius:2px;animation:cue 1.7s ease infinite}
@@ -423,7 +429,7 @@
   .quote .container{padding-block:clamp(44px,6vw,72px)}
   .quote blockquote{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(28px,4.4vw,52px);font-weight:500;line-height:1.22;letter-spacing:-.015em;max-width:20em;text-wrap:balance}
   .quote cite{display:block;margin-top:20px;font-style:normal;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600}
-  .quote .mark{position:absolute;right:3vw;bottom:-40px;font-family:'Playfair Display',serif;font-size:220px;color:rgba(201,162,39,.06);line-height:1;pointer-events:none}
+  .quote .mark{position:absolute;right:3vw;bottom:-40px;font-family:'Playfair Display',serif;font-size:220px;color:rgba(247,226,26,.06);line-height:1;pointer-events:none}
 
   /* ---------- CTA ---------- */
   .cta{background:var(--gold);color:#0A0A0A;text-align:center}
@@ -578,8 +584,7 @@
 <header class="site-header" id="header">
   <div class="header-inner">
     <a href="#top" class="brand" aria-label="Spazio Luce, inicio">
-      <b>SPAZIO&nbsp;LUCE</b>
-      <span>Ingeniería · Proyectos · Obras</span>
+      <svg class="brand-logo" viewBox="0 0 1000 320" role="img" aria-label="Spazio Luce" xmlns="http://www.w3.org/2000/svg"><g fill="#F7E21A"><path transform="translate(-70.6,-180.3) scale(0.588,0.35)" d="M120,640 C120,560 250,515 450,515 C900,515 1500,640 1818,741 C1500,700 1000,630 600,625 C380,625 190,655 170,700 C170,730 180,745 187,757 C150,735 120,690 120,640 Z"/><path transform="rotate(180 500 160) translate(-70.6,-180.3) scale(0.588,0.35)" d="M120,640 C120,560 250,515 450,515 C900,515 1500,640 1818,741 C1500,700 1000,630 600,625 C380,625 190,655 170,700 C170,730 180,745 187,757 C150,735 120,690 120,640 Z"/></g><text x="124" y="204" textLength="752" lengthAdjust="spacing" font-family="'Playfair Display',Georgia,serif" font-size="124" font-weight="500" fill="#F4F0E6">SPAZIO LUCE</text></svg>
     </a>
     <nav class="nav" id="nav" aria-label="Navegación principal">
       <a href="#servicios">Servicios</a>
@@ -813,8 +818,7 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <b>SPAZIO&nbsp;LUCE</b>
-        <span>Ingeniería · Proyectos · Obras</span>
+        <svg class="brand-logo" viewBox="0 0 1000 320" role="img" aria-label="Spazio Luce" xmlns="http://www.w3.org/2000/svg"><g fill="#F7E21A"><path transform="translate(-70.6,-180.3) scale(0.588,0.35)" d="M120,640 C120,560 250,515 450,515 C900,515 1500,640 1818,741 C1500,700 1000,630 600,625 C380,625 190,655 170,700 C170,730 180,745 187,757 C150,735 120,690 120,640 Z"/><path transform="rotate(180 500 160) translate(-70.6,-180.3) scale(0.588,0.35)" d="M120,640 C120,560 250,515 450,515 C900,515 1500,640 1818,741 C1500,700 1000,630 600,625 C380,625 190,655 170,700 C170,730 180,745 187,757 C150,735 120,690 120,640 Z"/></g><text x="124" y="204" textLength="752" lengthAdjust="spacing" font-family="'Playfair Display',Georgia,serif" font-size="124" font-weight="500" fill="#F4F0E6">SPAZIO LUCE</text></svg>
         <p>Diseñamos, remodelamos y construimos espacios que inspiran en la Ciudad de México y el Estado de México.</p>
       </div>
       <div class="footer-col">

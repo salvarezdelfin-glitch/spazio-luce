@@ -10,12 +10,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' fill='%23C9A227' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' fill='%23F7E21A' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
 <style>
   *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
   :root{
-    --gold:#C9A227;--gold-bright:#E4B84A;--bg:#0A0A0A;--bg-soft:#0F0F0E;
-    --surface:#151513;--text:#F4F0E6;--muted:#9A9280;--line:rgba(201,162,39,0.18);
+    --gold:#F7E21A;--gold-bright:#FFEB4D;--bg:#0A0A0A;--bg-soft:#0F0F0E;
+    --surface:#151513;--text:#F4F0E6;--muted:#9A9280;--line:rgba(247,226,26,0.18);
     --ease-out:cubic-bezier(0.23,1,0.32,1);
   }
   html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
@@ -74,7 +74,7 @@
   }
   .check-pill:active{transform:scale(.97)}
   .check-pill input{margin:0;width:auto;accent-color:var(--gold)}
-  .check-pill.checked{border-color:var(--gold);color:var(--text);background:rgba(201,162,39,.08)}
+  .check-pill.checked{border-color:var(--gold);color:var(--text);background:rgba(247,226,26,.08)}
 
   .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 
@@ -115,12 +115,16 @@
     *{transition:none!important}
     .card > :not(.done),.msg,.done .check,.done h2,.done p{animation:none}
   }
+
+  /* Logo de la marca en SVG: sin fondo, se funde con la página */
+  .brand-logo{display:block;height:60px;width:auto;overflow:visible}
+  .footer-brand .brand-logo{height:84px;margin-bottom:6px}
 </style>
 </head>
 <body>
 <header class="topbar">
   <a href="../" class="brand" aria-label="Spazio Luce">
-    <b>SPAZIO&nbsp;LUCE</b>
+    <svg class="brand-logo" viewBox="0 0 1000 320" role="img" aria-label="Spazio Luce" xmlns="http://www.w3.org/2000/svg"><g fill="#F7E21A"><path transform="translate(-70.6,-180.3) scale(0.588,0.35)" d="M120,640 C120,560 250,515 450,515 C900,515 1500,640 1818,741 C1500,700 1000,630 600,625 C380,625 190,655 170,700 C170,730 180,745 187,757 C150,735 120,690 120,640 Z"/><path transform="rotate(180 500 160) translate(-70.6,-180.3) scale(0.588,0.35)" d="M120,640 C120,560 250,515 450,515 C900,515 1500,640 1818,741 C1500,700 1000,630 600,625 C380,625 190,655 170,700 C170,730 180,745 187,757 C150,735 120,690 120,640 Z"/></g><text x="124" y="204" textLength="752" lengthAdjust="spacing" font-family="'Playfair Display',Georgia,serif" font-size="124" font-weight="500" fill="#F4F0E6">SPAZIO LUCE</text></svg>
     <span>Ingeniería · Proyectos · Obras</span>
   </a>
   <a href="../" class="back">← Volver al sitio</a>
